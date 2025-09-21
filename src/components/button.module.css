@@ -1,0 +1,108 @@
+/* Center the whole game */
+.main, .main2, .row {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+}
+
+/* Base style for all Tic Tac Toe cells */
+button {
+  width: 100px;
+  height: 100px;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 6px;
+  border: 2px solid #2c3e50;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f0f0f0, #dcdcdc);
+  color: #2c3e50;
+  cursor: pointer;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.2),
+              -2px -2px 6px rgba(255,255,255,0.7);
+  transition: all 0.25s ease;
+}
+
+/* Hover effect */
+button:hover {
+  background: #f39c12;
+  color: white;
+  transform: scale(1.08);
+}
+
+/* Already filled (disabled) cells */
+button:disabled {
+  background: #95a5a6;
+  color: #2c3e50;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Scoreboard container */
+.score {
+  margin-top: 30px;
+  text-align: center;
+  background: rgba(44, 62, 80, 0.8);
+  padding: 15px;
+  border-radius: 12px;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Player 1 & 2 scores */
+.score1,
+.score2 {
+  font-size: 1.3rem;
+  margin: 8px 0;
+  font-weight: bold;
+  color: #f1c40f;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Final result */
+.score3 {
+  font-size: 1.4rem;
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  display: inline-block;
+  background: #27ae60;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+.res {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  /*redgradient*/color: white;
+  border: none;
+  padding: 32px 28px;
+  width: 180px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  -webkit-transition: transform 0.2s ease, box-shadow 0.2s ease;
+  -moz-transition: transform 0.2s ease, box-shadow 0.2s ease;
+  -ms-transition: transform 0.2s ease, box-shadow 0.2s ease;
+  -o-transition: transform 0.2s ease, box-shadow 0.2s ease;
+ 
+}
+
+.res:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(255, 65, 108, 0.5);
+  -webkit-transform: scale(1.05);
+  -moz-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  -o-transform: scale(1.05);
+}
+
+.res:active {
+  transform: scale(0.95);
+  box-shadow: 0px 2px 6px rgba(255, 65, 108, 0.3);
+}
+
